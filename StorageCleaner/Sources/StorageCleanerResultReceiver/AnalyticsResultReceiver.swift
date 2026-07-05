@@ -8,7 +8,7 @@
 
 import Foundation
 
-/// AnalyticsResultReceiver is StorageCleanerResultReceiver's concerete implementation which is responsible to report removal result data points to provided performance tracker
+/// AnalyticsResultReceiver is StorageCleanerResultReceiver's concrete implementation which is responsible to report removal result data points to provided performance tracker
 public final class AnalyticsResultReceiver: StorageCleanerResultReceiver {
 
     private let storageCleanerTrackingKey = "Disk Cleaner"
@@ -22,8 +22,8 @@ public final class AnalyticsResultReceiver: StorageCleanerResultReceiver {
     
     /// AnalyticsResultReceiver init
     ///
-    /// AnalyticsResultReceiver is StorageCleanerResultReceiver's concerete implementation which is responsible to report removal result data points to provided performance tracker
-    /// - Parameter performanceTracker: performace tracker where the perfomance metric should be reported to
+    /// AnalyticsResultReceiver is StorageCleanerResultReceiver's concrete implementation which is responsible to report removal result data points to provided performance tracker
+    /// - Parameter performanceTracker: performance tracker where the performance metric should be reported to
     public init?(performanceTracker: PerformanceTracker?, attributesMapProvider: (() -> [String: String])? = nil) {
         guard let performanceTracker = performanceTracker else {
             return nil

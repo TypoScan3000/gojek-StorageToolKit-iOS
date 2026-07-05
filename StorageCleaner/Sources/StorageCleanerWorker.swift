@@ -22,8 +22,8 @@ public class StorageCleanerWorker {
     
     /// Creates PercentageStorageSpaceAvailabilityConstraint
     /// - Parameters:
-    ///   - config: StorageCleanerConfig comforming object
-    ///   - performanceTracker: PerformanceTracker comforming object
+    ///   - config: StorageCleanerConfig conforming object
+    ///   - performanceTracker: PerformanceTracker conforming object
     ///   - cacheRootDirectory: optional cacheRootDirectory description
     public init(
         config: StorageCleanerConfig,
@@ -45,7 +45,7 @@ public class StorageCleanerWorker {
             .appendingPathComponent("fsCachedData")
     }
     
-    // Exclude the designated file from rempvable items list
+    // Exclude the designated file from removable items list
     private func excludingFilesFilter(_ file: URL) -> Bool {
         return excludedFileList.contains(file.lastPathComponent) == false
     }
@@ -73,7 +73,7 @@ public class StorageCleanerWorker {
                     diskSpaceProvider: diskSpaceProvider
                 ),
                 
-                // This envelopes get asked for removable items if the above contraint is met, this envelop contains sub envelop and when the removable item is called upon this it merges the result from sub enveloped
+                // This envelopes get asked for removable items if the above constraint is met, this envelop contains sub envelop and when the removable item is called upon this it merges the result from sub enveloped
                 delegate: StorageEnvelopes(
                     
                     // This envelop fetches the stale files which are not used in the a set time duration
@@ -83,7 +83,7 @@ public class StorageCleanerWorker {
                         thresholdTimeInterval: config.cacheFileAgeLimitInTimeInterval
                     ),
                     
-                    // This constraint only allows call to delegate evenloe if the current avaiaable space is <= to the space in byte provided
+                    // This constraint only allows call to delegate envelope if the current available space is <= to the space in byte provided
                     ConstrainedEnvelopeProxy(
                         constraint: ExactStorageSpaceAvailabilityConstraint(
                             comparator: <=,

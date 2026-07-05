@@ -7,10 +7,10 @@
 
 import Foundation
 
-/// Directory Enveloper is responsible to collect removable files from provioded directory
+/// Directory Enveloper is responsible to collect removable files from provided directory
 public final class DirectoryEnvelope: StorageEnvelope {
     
-    /// Directory to fetchf file from, this directory is traversed in depth first fashion so the file included are also from relative subdirectories
+    /// Directory to fetch file from, this directory is traversed in depth first fashion so the file included are also from relative subdirectories
     private var directoryURL: URL
     /// File fileter to apply on collected file
     private var filter: FileFilter? = nil
@@ -21,7 +21,7 @@ public final class DirectoryEnvelope: StorageEnvelope {
     
     /// Creates a new DirectoryEnvelope
     /// - Parameters:
-    ///   - directoryURL: Directory to fetchf file from, this directory is traversed in depth first fashion so the file included are also from relative subdirectories
+    ///   - directoryURL: Directory to fetch file from, this directory is traversed in depth first fashion so the file included are also from relative subdirectories
     ///   - filter: File fileter to apply on collected file
     ///   - fileComparator: File comparitor to sort the files
     ///   - sizeLimitInBytes: Size limit to trim the file limit

@@ -54,7 +54,7 @@ public final class LegacyStaleFilesEnvelope: StorageEnvelope {
         return files
     }
     
-    /// Checks the last accessed time vs the current time time diffrence and compare that with provided time interval to check if the file is stale
+    /// Checks the last accessed time vs the current time time difference and compare that with provided time interval to check if the file is stale
     /// - Parameter fileURL: url of file
     /// - Returns: returns true if file is stale otherwise false
     private func isStale(_ fileURL: URL) -> Bool {

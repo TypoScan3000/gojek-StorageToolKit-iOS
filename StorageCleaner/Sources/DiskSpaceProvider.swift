@@ -27,7 +27,7 @@ public class DiskSpaceProvider {
         return space ?? 0
     }
     
-    /// Fetch the available according to provided usage tyep
+    /// Fetch the available according to provided usage type
     /// - Parameter usageType: usage type of disk space
     /// - Returns: returns size
     public func getFreeDiskSpace(forUsageType usageType: UsageType) throws -> Int64 {
@@ -45,7 +45,7 @@ public class DiskSpaceProvider {
         return size ?? 0
     }
     
-    /// Get free disk space irrelevent to usage type iOS 13 prior API
+    /// Get free disk space irrelevant to usage type iOS 13 prior API
     /// - Returns: returns size
     public func getFreeDiskSpace() throws -> Int64 {
         let systemAttributes = try FileManager.default.attributesOfFileSystem(forPath: homeDirectoryPath)

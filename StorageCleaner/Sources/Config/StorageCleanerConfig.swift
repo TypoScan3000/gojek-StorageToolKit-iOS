@@ -53,7 +53,7 @@ public protocol StorageCleanerConfig {
     /// This `Int64` value represents that limit (in bytes).
     var cacheDirSizeLimitInBytes: Int64 { get set }
     
-    /// Interval in secods for periodic cleanup
+    /// Interval in seconds for periodic cleanup
     var cleanUpInterval: TimeInterval { get set }
     
 }

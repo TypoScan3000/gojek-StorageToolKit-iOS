@@ -21,7 +21,7 @@ public struct StorageCleanerDefaultConfig {
     public static let cleanUpInterval: TimeInterval = 2 * 24 * 60 * 60
 }
 
-/// Represets default concrete implementation of ``StorageCleanerConfig``
+/// Represents default concrete implementation of ``StorageCleanerConfig``
 public struct StorageCleanerConfiguration: StorageCleanerConfig {
     
     public var isEnabled: Bool = true

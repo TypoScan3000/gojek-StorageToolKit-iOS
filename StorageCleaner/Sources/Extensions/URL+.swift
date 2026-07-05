@@ -14,7 +14,7 @@ enum FileTypeError: Error {
 
 extension URL {
     
-    /// Return the size of content at url, it can be file size or diretory's meta data size
+    /// Return the size of content at url, it can be file size or directory's meta data size
     /// - Returns: size of content in bytes
     func getSizeOfContent() -> Int64 {
         let size = try? FileManager.default.attributesOfItem(atPath: path)[.size] as? NSNumber
@@ -23,7 +23,7 @@ extension URL {
     }
     
     /// Returns last access date of that
-    /// - Returns: Date when the file assicoated with the url was last accessed
+    /// - Returns: Date when the file associated with the url was last accessed
     func getLastAccessDate() -> Date? {
         let resourceValues = try? resourceValues(forKeys: [.contentAccessDateKey])
         return resourceValues?.contentAccessDate

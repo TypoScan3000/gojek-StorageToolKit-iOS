@@ -13,9 +13,9 @@ import Foundation
 ///     - The spaceInPercentage is passed as 0.25 representing 25% of storage
 ///     - Then when isMet() is call it will yield true
 /// - If the Free Space is now 24 GB
-///     - It will again yeild true
+///     - It will again yield true
 /// - if the Free Space is now 26 GB
-///     - It will yeild false
+///     - It will yield false
 public final class PercentageStorageSpaceAvailabilityConstraint: CleanUpConstraint {
     
     /// Comparitor of spaceInPercentage against availableSpaceInPercentage  you can either pass and closure with float compared with float or you could pass any boolean operation like <=, >=, <,> as comparitors

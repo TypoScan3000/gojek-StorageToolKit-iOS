@@ -13,17 +13,17 @@ public class ItemRemovalResult {
     public var freedSpaceInBytes: Int64
     /// Space that was not able to be free after cleanup due to some errors in byte
     public var unremovedItemsSpaceInBytes: Int64
-    /// URL's set that were succesfully removed
+    /// URL's set that were successfully removed
     public var removedItemUris: Set<URL>
-    /// URL to error map for file that was not able to deleted due to errors
+    /// URL to error map for file that was not able to be deleted due to errors
     public var unremovedItems: [URL: Error]
     
     /// Creates ItemRemovalResult with provided attributes
     /// - Parameters:
     ///   - freedSpaceInBytes: Space free by cleaner in bytes
     ///   - unremovedItemsSpaceInBytes: Space that was not able to be free after cleanup due to some errors in byte
-    ///   - removedItemUris: URL's set that were succesfully removed
-    ///   - unremovedItems: URL to error map for file that was not able to deleted due to errors
+    ///   - removedItemUris: URL's set that were successfully removed
+    ///   - unremovedItems: URL to error map for file that was not able to be deleted due to errors
     public init(
         freedSpaceInBytes: Int64,
         unremovedItemsSpaceInBytes: Int64,

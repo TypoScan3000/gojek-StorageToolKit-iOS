@@ -13,7 +13,7 @@ public final class RemovableFiles: RemovableItems {
     /// Urls of files
     var fileURls: [URL]
     
-    /// Count of elligible files
+    /// Count of eligible files
     public var count: Int { fileURls.count }
     lazy public var sizeInBytes: Int64 = {
         return fileURls.reduce(0) { partialResult, url -> Int64 in
@@ -60,8 +60,8 @@ public final class RemovableFiles: RemovableItems {
         return commit(shouldActuallyDelete: false)
     }
     
-    /// Deletes the file depending on `shouldActuallyDelete` vauleu and genrates the removal result
-    /// - Parameter shouldActuallyDelete: if the action should commited or should just calculate the size that could have freed if deleted
+    /// Deletes the file depending on `shouldActuallyDelete` value and generates the removal result
+    /// - Parameter shouldActuallyDelete: if the action should committed or should just calculate the size that could have freed if deleted
     /// - Returns: removal result
     func commit(shouldActuallyDelete: Bool) -> ItemRemovalResult {
         var removedUrls = Set<URL>()
